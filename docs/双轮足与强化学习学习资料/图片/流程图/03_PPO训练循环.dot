@@ -1,0 +1,12 @@
+digraph G {
+rankdir=LR; graph [bgcolor="#f8fafc", pad="0.35", nodesep="0.40", ranksep="0.55", fontname="Noto Sans CJK SC", fontsize=20]; node [shape=box, style="rounded,filled", fillcolor="#e8f0fe", color="#7b9dcc", fontname="Noto Sans CJK SC", fontsize=15, margin="0.20,0.13"]; edge [color="#52647a", fontname="Noto Sans CJK SC", fontsize=12, arrowsize=0.8];
+label="PPO：固定评价规则，学习控制策略参数";labelloc=t;
+rule [label="环境与奖励配置\n由研发人员设定",fillcolor="#fef3c7",color="#c2a45c"];
+actor [label="Actor 策略\n根据观测采样动作"];
+sim [label="Isaac Lab 仿真\n执行动作、计算奖励"];
+data [label="采集状态转移\n观测、动作、奖励、终止信息"];
+critic [label="Critic 估值\n计算回报与优势"];
+update [label="PPO 优化\n更新 Actor／Critic 参数",fillcolor="#dcfce7",color="#77ab87"];
+rule -> sim;actor -> sim -> data -> critic -> update;
+update -> actor [label="下一轮采样",color="#4d75b3"];
+}

@@ -1,0 +1,47 @@
+{
+  "tests": {
+    "vmc": {
+      "configurations": 100,
+      "difference_steps": [
+        1e-05,
+        1e-06
+      ],
+      "max_absolute_error": 2.945e-10
+    },
+    "policy_linearization": {
+      "jacobian_shape": [
+        22,
+        75
+      ],
+      "seed": 2026,
+      "perturbations": [
+        0.01,
+        0.005
+      ],
+      "errors": [
+        0.00040833684033714235,
+        0.00010115552140632644
+      ]
+    },
+    "mujoco": {
+      "command_velocity": [
+        0.5,
+        0,
+        0
+      ],
+      "duration": 10,
+      "steps": 250,
+      "final_base_position": [
+        5.3523590245498065,
+        0.017866568972066874,
+        -0.03601886389070792
+      ]
+    }
+  },
+  "environment": "../environment.json",
+  "limitations": [
+    "Existing installed dependencies; fresh dependency installation not tested.",
+    "No retraining or real robot test.",
+    "Base z is the MJCF root coordinate, not torso ground clearance."
+  ]
+}

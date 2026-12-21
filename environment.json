@@ -1,0 +1,18 @@
+{
+  "python": "3.10.12",
+  "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.35",
+  "packages": {
+    "numpy": "1.26.4",
+    "torch": "2.13.0",
+    "mujoco": "3.10.0",
+    "onnxruntime": "1.23.2",
+    "omegaconf": "2.3.1",
+    "inputs": "0.5"
+  },
+  "upstream_commit": "984741a3623c93b0583ccfdc479f1f8b1c4d900e",
+  "submodules": [
+    "fc90fedd008b1e56a22e3c5221548d6b24f49707 source/berkeley_humanoid_lite_assets (v2025.09.03-1-gfc90fed)",
+    " 652777cc7c49884e7cd7ddfada758dc1979bf627 source/berkeley_humanoid_lite_lowlevel (heads/main)"
+  ],
+  "note": "Runtime snapshot; transitive packages recorded in validation/pip-freeze.txt."
+}

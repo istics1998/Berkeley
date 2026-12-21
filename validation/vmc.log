@@ -1,0 +1,3 @@
+PASS: 100 configurations, 2 perturbation sizes; max absolute error = 2.945e-10
+Column order: [Tp, F]; task-coordinate order: [phi0, L0].
+Not a validation of actuator direction, assembly branch, or the complete LQR model.

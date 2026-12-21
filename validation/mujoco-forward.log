@@ -1,0 +1,11 @@
+Loading config file from /tmp/bhl-academic-release/configs/policy_humanoid.yaml
+Policy frequency:  25.0
+Physics frequency:  2000.0
+Physics substeps:  80
+Using ONNX runner
+Simulation status: {"simulated_seconds": 1.9999999999998352, "command_velocity": [0.5, 0.0, 0.0], "base_position": [0.7751908846100364, 0.025308068837656513, -0.04105973684812218], "horizontal_speed": 0.8828424858591223}
+Simulation status: {"simulated_seconds": 4.000000000000503, "command_velocity": [0.5, 0.0, 0.0], "base_position": [1.926512564632507, -0.08796638062328024, -0.042744425967924715], "horizontal_speed": 0.5280911514911582}
+Simulation status: {"simulated_seconds": 5.999999999999394, "command_velocity": [0.5, 0.0, 0.0], "base_position": [3.070168707910572, -0.1029031119045389, -0.03732660937515698], "horizontal_speed": 0.509410493675601}
+Simulation status: {"simulated_seconds": 7.999999999998286, "command_velocity": [0.5, 0.0, 0.0], "base_position": [4.20667460970307, -0.1321004037333034, -0.03732378004906594], "horizontal_speed": 0.4297612142849273}
+Simulation status: {"simulated_seconds": 10.00000000000073, "command_velocity": [0.5, 0.0, 0.0], "base_position": [5.3523590245498065, 0.017866568972066874, -0.03601886389070792], "horizontal_speed": 0.6172950362275198}
+Simulation summary: {"steps": 250, "simulated_seconds": 10.0, "initial_base_position": [0.0, 0.0, 0.0], "final_base_position": [5.3523590245498065, 0.017866568972066874, -0.03601886389070792], "base_height_range": [-0.04787350308174287, 0.0]}

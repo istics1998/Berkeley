@@ -1,0 +1,16 @@
+{
+  "jacobian_shape": [
+    22,
+    75
+  ],
+  "perturbations": [
+    0.01,
+    0.005
+  ],
+  "linearization_errors": [
+    0.00040833684033714235,
+    0.00010115552140632644
+  ],
+  "seed": 2026
+}
+PASS: local approximation only; not an equilibrium or stability test.

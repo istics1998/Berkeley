@@ -1,0 +1,9 @@
+digraph G {
+rankdir=LR; graph [bgcolor="#f8fafc", pad="0.35", nodesep="0.40", ranksep="0.55", fontname="Noto Sans CJK SC", fontsize=20]; node [shape=box, style="rounded,filled", fillcolor="#e8f0fe", color="#7b9dcc", fontname="Noto Sans CJK SC", fontsize=15, margin="0.20,0.13"]; edge [color="#52647a", fontname="Noto Sans CJK SC", fontsize=12, arrowsize=0.8];
+label="反馈控制的两种实现";labelloc=t;
+subgraph cluster_lqr {label="串联腿：LQR／PID ＋ VMC";style="rounded";color="#b7cbe7";
+a [label="六状态 X\n参考 Xd、腿长 L₀"]; b [label="姿态 LQR\n＋位移串级 PID"];c [label="T → 轮电机换算\nTp ＋ F → VMC"];d [label="关节 MIT 力矩\n轮毂 DJI 电流",fillcolor="#dcfce7"];a -> b -> c -> d;}
+subgraph cluster_rl {label="伯克利人形：策略网络 ＋ PD";style="rounded";color="#b7cbe7";
+e [label="75 维观测 o\n含期望速度"];f [label="策略网络\na = πϑ(o)"];g [label="目标关节角\nqd = q₀ ＋ 0.25a"];h [label="关节 PD\n力矩限幅",fillcolor="#dcfce7"];e -> f -> g -> h;}
+{rank=same;a;e;} {rank=same;b;f;} {rank=same;c;g;} {rank=same;d;h;}
+}

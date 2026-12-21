@@ -1,0 +1,11 @@
+{
+  "method": "static inspection only; no simulation or training rerun",
+  "python_sources_parsed": 33,
+  "mjcf_files": 2,
+  "mesh_references_resolved": 26,
+  "models": [
+    "policy_humanoid.onnx"
+  ],
+  "dependencies": "Exact versions confirmed on PyPI; CPU torch 2.13.0 wheel confirmed on download.pytorch.org",
+  "source_layout": "regular files, no symlinks, no local absolute runtime paths"
+}
